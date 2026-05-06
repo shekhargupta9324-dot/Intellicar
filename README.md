@@ -56,7 +56,7 @@ IntelliCar is a full-stack, production-ready system. It leverages artificial int
 - [Cloudinary](https://cloudinary.com/) Account
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/satyamkumar052/IntelliCar.git
+git clone (https://github.com/shekhargupta9324-dot/Intellicar.git)
 cd IntelliCar
 ```
 ### 2. Setup the Backend
@@ -147,3 +147,4 @@ IntelliCar/
 ```
 
 ---
+Live URL:https://intellicarr.onrender.com/
